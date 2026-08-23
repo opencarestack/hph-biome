@@ -3,6 +3,7 @@ from __future__ import annotations
 from importlib.metadata import PackageNotFoundError, version
 
 from hphbiome.article import ArticleText, load_article_texts
+from hphbiome.chunking import ArticleChunk, chunk_article_texts
 from hphbiome.collection import KnowledgeCollection
 from hphbiome.context import (
     build_structured_knowledge_context,
@@ -45,6 +46,7 @@ __all__ = [
     'FIELD_LABELS',
     'KNOWLEDGE_COLLECTION_SCHEMA_VERSION',
     'RECOMMENDED_BIOME_FIELDS',
+    'ArticleChunk',
     'ArticleText',
     'CuratedKnowledgeRecord',
     'KnowledgeCollection',
@@ -55,6 +57,7 @@ __all__ = [
     'build_prompt_fragment',
     'build_structured_knowledge_context',
     'build_text_knowledge_context',
+    'chunk_article_texts',
     'field_description',
     'field_label',
     'has_value',
