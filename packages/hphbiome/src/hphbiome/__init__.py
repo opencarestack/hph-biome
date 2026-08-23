@@ -21,7 +21,12 @@ from hphbiome.core import (
 )
 from hphbiome.knowledge import CuratedKnowledgeRecord
 from hphbiome.reference import ScientificReference
-from hphbiome.retrieval import RetrievedKnowledge, retrieve_knowledge
+from hphbiome.retrieval import (
+    RetrievedArticleChunk,
+    RetrievedKnowledge,
+    retrieve_article_chunks,
+    retrieve_knowledge,
+)
 from hphbiome.serialization import (
     KNOWLEDGE_COLLECTION_SCHEMA_VERSION,
     knowledge_collection_from_dict,
@@ -50,6 +55,7 @@ __all__ = [
     'ArticleText',
     'CuratedKnowledgeRecord',
     'KnowledgeCollection',
+    'RetrievedArticleChunk',
     'RetrievedKnowledge',
     'ScientificReference',
     '__version__',
@@ -68,6 +74,7 @@ __all__ = [
     'load_article_texts',
     'load_knowledge_collection_json',
     'missing_recommended_fields',
+    'retrieve_article_chunks',
     'retrieve_knowledge',
     'save_knowledge_collection_json',
 ]
